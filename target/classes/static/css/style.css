@@ -1,0 +1,15 @@
+:root {
+  --radius: 1rem;
+}
+.hero-placeholder {
+  min-height: 240px;
+  background: repeating-linear-gradient(45deg, rgba(0,0,0,.03), rgba(0,0,0,.03) 10px, rgba(0,0,0,.06) 10px, rgba(0,0,0,.06) 20px);
+}
+.card, .hero-placeholder, .form-control, .btn, .modal-content {
+  border-radius: var(--radius) !important;
+}
+.table td, .table th {
+  vertical-align: middle;
+}
+/* util */
+.hidden { display: none !important; }

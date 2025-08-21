@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Barbearia - Login</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="css/style.css" rel="stylesheet" />
+
+</head>
+<body class="d-flex align-items-center py-5">
+<main class="container">
+  <div class="row justify-content-center">
+    <div class="col-md-5">
+      <div class="card p-4 shadow-sm">
+        <h1 class="h4 text-center mb-3">Acessar sistema</h1>
+        <form id="form-login" class="needs-validation" novalidate>
+          <div class="mb-3">
+            <label class="form-label">Usuário</label>
+            <input id="login-user" class="form-control" required minlength="3">
+            <div class="invalid-feedback">Informe o usuário (mín. 3).</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Senha</label>
+            <input id="login-pass" type="password" class="form-control" required minlength="4">
+            <div class="invalid-feedback">Informe a senha (mín. 4).</div>
+          </div>
+          <button class="btn btn-primary w-100" type="submit">Entrar</button>
+        </form>
+        <div id="login-alert" class="alert alert-danger mt-3 d-none">Usuário ou senha inválidos.</div>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

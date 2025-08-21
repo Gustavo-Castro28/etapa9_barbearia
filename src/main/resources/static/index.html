@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Barbearia - Início</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="css/style.css" rel="stylesheet" />
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="index.html">Barbearia</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="agendamentos.html">Agendamentos</a></li>
+        <li class="nav-item"><a class="nav-link" href="clientes.html">Clientes</a></li>
+        <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="container py-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <h1 class="display-5 fw-semibold">Bem-vindo à Barbearia</h1>
+      <p class="lead">Gerencie clientes, serviços e agendamentos de forma simples.</p>
+      <div class="d-flex gap-2">
+        <a class="btn btn-primary" href="agendamentos.html">Novo agendamento</a>
+        <a class="btn btn-outline-secondary" href="clientes.html">Cadastrar cliente</a>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="hero-placeholder rounded-4 border d-flex align-items-center justify-content-center p-5">
+        <div class="text-center">
+          <div class="display-6">💈</div>
+          <div class="mt-2">Sua agenda do dia aparece aqui</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">Próximos horários</h5>
+          <ul id="lista-proximos" class="list-group list-group-flush small"></ul>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">Serviços mais usados</h5>
+          <ul class="list-group list-group-flush small">
+            <li class="list-group-item d-flex justify-content-between">
+              Corte clássico <span class="badge text-bg-secondary">R$ 40,00</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between">
+              Barba <span class="badge text-bg-secondary">R$ 30,00</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between">
+              Corte + Barba <span class="badge text-bg-secondary">R$ 65,00</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">Avisos</h5>
+          <div class="small text-muted">Sem avisos por enquanto.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="text-center py-4 small text-muted border-top mt-5">
+  <div>© 2025 Barbearia — Protótipo Front‑end</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
